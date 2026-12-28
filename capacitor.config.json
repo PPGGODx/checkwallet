@@ -1,0 +1,13 @@
+{
+  "appId": "com.checkwallet.app",
+  "appName": "Check Wallet",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0F0F11",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
